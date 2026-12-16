@@ -336,7 +336,7 @@ dialog.scheda .chiudi{position:absolute;top:12px;right:12px;width:46px;height:46
 
 /* ---------- Scroll reveal ---------- */
 .rivela{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.rivela.vista{opacity:1;transform:none}
+.rivela.vista{opacity:1;transform:none} .credito{position:absolute;right:8px;bottom:6px;font-size:11px;line-height:1.3;color:#fff;background:rgba(0,0,0,.5);padding:2px 7px;border-radius:4px;text-decoration:none}
 
 /* Foto accanto agli orari */
 .orari{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}
