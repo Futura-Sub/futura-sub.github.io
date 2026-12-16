@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diventa socio · Futura Sub Dive Team</title>
+<meta name="claude:search" content="Sito web dell'associazione subacquea Futura Sub Dive Team di Ivrea: eventi, corsi, orari della piscina, gite, galleria fotografica e area soci. Design fotografico rosso, bianco e blu petrolio con logo del cavalluccio marino. Sito multipagina per un club sportivo subacqueo.">
+<meta name="description" content="Richiesta di adesione al Futura Sub di Ivrea: corsi, piscina, aquagym, immersioni, gite e viaggi.">
+<link rel="canonical" href="https://www.futurasub.it/diventa-socio.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Futura Sub Dive Team">
+<meta property="og:title" content="Diventa socio · Futura Sub Dive Team">
+<meta property="og:description" content="Richiesta di adesione al Futura Sub di Ivrea: corsi, piscina, aquagym, immersioni, gite e viaggi.">
+<meta property="og:image" content="https://www.futurasub.it/assets/img/hero-subacquei.jpg">
+<meta name="theme-color" content="#c8102e">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="socio">
+<main id="contenuto">
+<section class="ph">
+  <img src="assets/img/gallery/gruppo-mare.jpg" alt="" fetchpriority="high">
+  <div class="wrap"><div class="briciole"><a href="index.html">Home</a> / Diventa socio</div><h1>Entra nel team</h1><p>Compila la richiesta di adesione: ti ricontattiamo per conoscerci e trovare il percorso giusto.</p></div>
+</section>
+<section class="sez grigia"><div class="wrap">
+  <div class="valori rivela" style="margin-bottom:40px">
+    <div class="valore"><h3>1. Richiesta</h3><p>Compila il modulo qui sotto con i tuoi dati e le attività che ti interessano.</p></div>
+    <div class="valore"><h3>2. Conosciamoci</h3><p>Ti ricontattiamo per conoscerci e capire cosa ti piacerebbe fare.</p></div>
+    <div class="valore"><h3>3. Tesseramento</h3><p>Ti tesseriamo al circolo e alla FIAS e sei pronto per corsi, uscite ed eventi.</p></div>
+  </div>
+  <form class="modulo" data-modulo="adesione" novalidate id="modulo">
+  <div class="campo" data-regola="nome" data-campo="nome"><label for="f-nome">Nome e cognome *</label><input id="f-nome" name="nome" autocomplete="name" required><div class="err" role="alert"></div></div>
+  <div class="campo" data-regola="email" data-campo="email"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" autocomplete="email" required><div class="err" role="alert"></div></div>
+  <div class="campo" data-regola="telefonoObbl" data-campo="telefono"><label for="f-tel">Telefono *</label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" required><div class="err" role="alert"></div></div>
+  <div class="campo"><label for="f-brev">Eventuale brevetto subacqueo</label><select id="f-brev" name="brevetto"><option value="">Nessun brevetto</option><option>Primo livello / Open Water</option><option>Secondo livello / Advanced</option><option>Terzo livello o superiore</option><option>Istruttore</option><option>Altro (lo specifico nel messaggio)</option></select></div>
+  <fieldset class="campo full" data-regola="attivita" data-campo="attivita" style="border:0;padding:0;margin:0"><legend style="font-weight:600;font-size:15px;margin-bottom:8px">Attività di interesse *</legend><div class="chips"><label><input type="checkbox" name="attivita" value="Corsi e brevetti"> Corsi e brevetti</label><label><input type="checkbox" name="attivita" value="Aquagym"> Aquagym</label><label><input type="checkbox" name="attivita" value="Immersioni in mare e lago"> Immersioni in mare e lago</label><label><input type="checkbox" name="attivita" value="Immersioni sotto i ghiacci"> Immersioni sotto i ghiacci</label><label><input type="checkbox" name="attivita" value="Gite e viaggi"> Gite e viaggi</label></div><div class="err" role="alert"></div></fieldset>
+  <div class="campo full"><label for="f-msg">Messaggio</label><textarea id="f-msg" name="messaggio" placeholder="Raccontaci la tua esperienza in acqua o cosa ti piacerebbe fare"></textarea></div>
+  <div class="campo full" data-regola="privacy" data-campo="privacy"><label class="check"><input type="checkbox" name="privacy" required> <span>Ho letto la <a href="privacy.html">privacy policy</a> e acconsento al trattamento dei miei dati per essere ricontattato dall'associazione. *</span></label><div class="err" role="alert"></div></div>
+  <div class="full" style="display:flex;flex-wrap:wrap;gap:14px;align-items:center"><button class="btn btn-rosso" type="submit">Invia la richiesta di adesione</button><span class="nota-tec">* campi obbligatori</span></div>
+  <div class="esito" aria-live="polite"></div>
+</form>
+</div></section>
+</main>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

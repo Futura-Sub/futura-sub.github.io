@@ -1,0 +1,33 @@
+{
+  "nome": "Futura Sub Dive Team",
+  "nomeLegale": "Futura Sub Ivrea ASD",
+  "citta": "Ivrea (TO)",
+  "fondazione": "1985",
+  "affiliazione": "FIAS – Federazione Italiana Attività Subacquee",
+  "email": "futurasubivrea@gmail.com",
+  "referente": {
+    "nome": "Marco",
+    "telefono": "345 976 9014",
+    "whatsapp": "393459769014"
+  },
+  "referenteGite": {
+    "nome": "Susanna",
+    "telefono": "348 639 2299",
+    "whatsapp": "393486392299"
+  },
+  "sede": "",
+  "piscina": "Piscina comunale di Ivrea",
+  "social": {
+    "facebook": "https://www.facebook.com/futurasub",
+    "youtube": "https://www.youtube.com/user/futurasub",
+    "instagram": ""
+  },
+  "albumFotoCompleto": "https://photos.app.goo.gl/98BuGsjz8meoD89z5",
+  "moduli": {
+    "_nota": "Per attivare l'invio online incolla qui l'indirizzo del servizio (Google Forms, Formspree, gestionale). Se vuoto, il sito prepara un'email o un messaggio WhatsApp e non finge l'invio.",
+    "adesione": "",
+    "contatti": "",
+    "iscrizioneEventi": "",
+    "areaRiservata": ""
+  }
+}

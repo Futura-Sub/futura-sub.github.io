@@ -1,0 +1,31 @@
+[
+  {
+    "id": "fias-base",
+    "titolo": "Corso FIAS Base",
+    "livello": "Primo livello",
+    "tipo": "Brevetto",
+    "descrizione": "Il primo brevetto per iniziare a respirare sott'acqua: lezioni di teoria, esercizi in piscina e immersioni in acque libere con gli istruttori del circolo.",
+    "requisiti": [
+      "Età minima e certificato medico: da confermare con la segreteria",
+      "Saper nuotare"
+    ],
+    "durata": "Da definire",
+    "periodo": "Su richiesta",
+    "daCompletare": true
+  },
+  {
+    "id": "fias-ghiacci",
+    "titolo": "Corso FIAS Immersione sotto i ghiacci",
+    "livello": "Specialità",
+    "tipo": "Specializzazione",
+    "descrizione": "La specialità per immergersi in sicurezza sotto la superficie ghiacciata di un lago d'alta quota. Si svolge durante il weekend al Lago Lod di Chamois.",
+    "requisiti": [
+      "Brevetto subacqueo",
+      "Attrezzatura adatta alle acque fredde"
+    ],
+    "durata": "Weekend",
+    "periodo": "29–31 gennaio 2027",
+    "link": "evento-ghiacci-2027.html",
+    "daCompletare": false
+  }
+]
