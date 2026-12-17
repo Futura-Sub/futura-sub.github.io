@@ -467,7 +467,7 @@ const initServizi = () => { const b = $('[data-servizi]'); if (b) b.innerHTML = 
 /* ---------- Evento ghiacci ---------- */
 const initGhiacci = async () => {
   countdown($('[data-countdown]'), new Date(2027, 0, 29, 18, 0));
-  $('[data-poster]')?.addEventListener('click', () => lbApri([{file: 'assets/img/locandina-ghiacci-2027.jpg', titolo: 'Locandina Prova il brivido 2027'}], 0)); const box = $('[data-album]'); if (box) { const g = (await carica('galleria').catch(() => [])).filter(x => x.album === box.dataset.album && !/locandina/.test(x.file)); box.innerHTML = g.map((x, i) => `<button data-i="${i}"><img src="${esc(x.file)}" alt="${esc(x.titolo)}" loading="lazy" decoding="async"><span>${esc(x.titolo)}</span></button>`).join(''); box.onclick = e => { const b = e.target.closest('[data-i]'); if (b) lbApri(g, +b.dataset.i); }; }
+  $('[data-poster]')?.addEventListener('click', () => lbApri([{file: 'assets/img/locandina-ghiacci-2027.jpg', titolo: 'Locandina Prova il brivido 2027'}], 0)); const box = $('[data-album]'); if (box) { const g = (await carica('galleria').catch(() => [])).filter(x => x.album === box.dataset.album && !/locandina/.test(x.file)); box.innerHTML = g.map((x, i) => x.video ? `<div class="album-video"><video src="${esc(x.video)}" poster="${esc(x.file)}" autoplay muted loop playsinline preload="metadata"></video><span>${esc(x.titolo)}</span></div>` : `<button data-i="${i}"><img src="${esc(x.file)}" alt="${esc(x.titolo)}" loading="lazy" decoding="async"><span>${esc(x.titolo)}</span></button>`).join(''); box.onclick = e => { const b = e.target.closest('[data-i]'); if (b) lbApri(g, +b.dataset.i); }; }
 };
 
 /* ---------- Avvio ---------- */
