@@ -428,3 +428,4 @@ dialog.scheda .chiudi{position:absolute;top:12px;right:12px;width:46px;height:46
 .album-video{grid-column:1/-1;aspect-ratio:3/1}
 @media (max-width:760px){.album-video{aspect-ratio:16/9}}
 @media (min-width:761px){.album button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+@media (max-width:760px){.album button:nth-child(2){grid-column:span 2;aspect-ratio:16/10}}
