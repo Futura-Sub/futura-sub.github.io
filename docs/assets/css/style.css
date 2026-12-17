@@ -425,3 +425,6 @@ dialog.scheda .chiudi{position:absolute;top:12px;right:12px;width:46px;height:46
 .album-video video{width:100%;height:100%;object-fit:cover;display:block}
 .album-video span{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;color:#fff;font:700 15px/1.2 var(--titoli);background:linear-gradient(transparent,rgba(0,0,0,.7))}
 @media (max-width:760px){.album-video{aspect-ratio:16/9}}
+.album-video{grid-column:1/-1;aspect-ratio:3/1}
+@media (max-width:760px){.album-video{aspect-ratio:16/9}}
+@media (min-width:761px){.album button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
