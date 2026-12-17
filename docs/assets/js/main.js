@@ -194,7 +194,7 @@ const apriScheda = e => {
     <h2>${esc(e.titolo)}</h2>
     <div class="meta">${ico('cal')}<span>${esc(dataLunga(e))}${e.orario ? ' · ' + esc(e.orario) : ''}</span></div>
     <div class="meta">${ico('pin')}<span>${esc(e.luogo)}</span></div>
-    <p style="margin-top:12px">${esc(e.sommario)}</p>
+    ${e.testo ? `<div class="testo-scheda">${e.testo}</div>` : `<p style="margin-top:12px">${esc(e.sommario)}</p>`}
     ${e.daConfermare ? '<p class="avviso">Appuntamento in programma: date e dettagli sono da confermare.</p>' : ''}
     <div class="azioni" style="display:flex;gap:10px;flex-wrap:wrap">
       ${futuro(e) && e.prenota ? `<a class="btn btn-wa" href="${waLink(`Ciao ${chiPrenota(e)[0]}, vorrei informazioni su: ${e.titolo}`, chiPrenota(e)[1])}" target="_blank" rel="noopener">${ico('wa')} Chiedi informazioni</a>` : ''}
