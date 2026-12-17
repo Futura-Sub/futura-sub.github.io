@@ -173,7 +173,7 @@ const chiPrenota = e => GITE.includes(e.categoria) ? ['Susanna', 'gite'] : ['Mar
 const cardEvento = e => {
   const f = futuro(e), a = parse(e.inizio), [nomeRef, chi] = chiPrenota(e);
   const img = e.immagine ? `<img src="${esc(e.immagine)}" alt="" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=vuota></div>'">${e.creditoFoto ? `<a class="credito" href="${esc(e.creditoLink || '#')}" target="_blank" rel="noopener">${esc(e.creditoFoto)}</a>` : ''}` : `<div class="vuota">${ico('sub')}</div>`;
-  const badge = e.dataTesto && !/^\d/.test(e.dataTesto) ? '' : `<div class="data-badge"><b>${a.getDate()}</b><span>${MESI3[a.getMonth()]}</span></div>`;
+  const badge = e.dataTesto && !/^(\d|Ponte)/.test(e.dataTesto) ? `<div class="data-badge mese"><b>${MESI3[a.getMonth()]}</b><span>${a.getFullYear()}</span></div>` : `<div class="data-badge"><b>${a.getDate()}</b><span>${MESI3[a.getMonth()]}</span></div>`;
   const tag = !f ? '<span class="tag passato">Archivio</span>' : e.daConfermare ? '<span class="tag conferma">Da confermare</span>' : `<span class="tag">${esc(e.categoria)}</span>`;
   const dett = e.pagina ? `<a class="btn btn-scuro" href="${esc(e.pagina)}">Dettagli</a>` : `<button class="btn btn-scuro" data-scheda="${esc(e.id)}">Dettagli</button>`;
   const pren = f && e.prenota ? `<a class="btn btn-wa" href="${waLink(`Ciao ${nomeRef}, vorrei informazioni su: ${e.titolo} (${dataLunga(e)})`, chi)}" target="_blank" rel="noopener">${ico('wa')} Prenota</a>` : '';
