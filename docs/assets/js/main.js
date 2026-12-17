@@ -465,15 +465,15 @@ const initFoto = async () => {
 const initServizi = () => { const b = $('[data-servizi]'); if (b) b.innerHTML = pannelloServizi(true); };
 
 /* ---------- Evento ghiacci ---------- */
-const initGhiacci = () => {
+const initGhiacci = async () => {
   countdown($('[data-countdown]'), new Date(2027, 0, 29, 18, 0));
-  $('[data-poster]')?.addEventListener('click', () => lbApri([{file: 'assets/img/locandina-ghiacci-2027.jpg', titolo: 'Locandina Prova il brivido 2027'}], 0));
+  $('[data-poster]')?.addEventListener('click', () => lbApri([{file: 'assets/img/locandina-ghiacci-2027.jpg', titolo: 'Locandina Prova il brivido 2027'}], 0)); const box = $('[data-album]'); if (box) { const g = (await carica('galleria').catch(() => [])).filter(x => x.album === box.dataset.album && !/locandina/.test(x.file)); box.innerHTML = g.map((x, i) => `<button data-i="${i}"><img src="${esc(x.file)}" alt="${esc(x.titolo)}" loading="lazy" decoding="async"><span>${esc(x.titolo)}</span></button>`).join(''); box.onclick = e => { const b = e.target.closest('[data-i]'); if (b) lbApri(g, +b.dataset.i); }; }
 };
 
 /* ---------- Avvio ---------- */
 (async () => {
   document.body.append(lb);
-  await montaLayout();
+  await montaLayout(); const ph = $('.ph .wrap'); if (ph && pagina !== 'home') { const back = document.createElement('a'); back.className = 'indietro'; back.href = pagina === 'ghiacci' ? 'eventi.html' : 'index.html'; back.setAttribute('aria-label', 'Torna indietro'); back.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span>Indietro</span>'; back.addEventListener('click', e => { if (document.referrer.startsWith(location.origin) && history.length > 1) { e.preventDefault(); history.back(); } }); ph.prepend(back); }
   $$('[data-wa]').forEach(a => { a.href = waLink(a.dataset.wa, a.dataset.chi); a.target = '_blank'; a.rel = 'noopener'; });
   initDomandaSocio(); initModuli(); renderOrari();
   const init = {home: initHome, eventi: initEventi, gite: initGite, corsi: initCorsi, foto: initFoto, servizi: initServizi, ghiacci: initGhiacci}[pagina];
