@@ -409,3 +409,14 @@ dialog.scheda .chiudi{position:absolute;top:12px;right:12px;width:46px;height:46
 .album button:hover img{transform:scale(1.05)}
 .album button span{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 10px;color:#fff;text-align:left;font:700 15px/1.2 var(--titoli);background:linear-gradient(transparent,rgba(0,0,0,.7))}
 @media (max-width:760px){.album{grid-template-columns:1fr 1fr;gap:8px}.album button:first-child{grid-column:span 2;aspect-ratio:16/10}.album button span{font-size:13px}}
+.lettera{max-width:780px}
+.lettera p,.lettera li{font-size:18px;line-height:1.65}
+.lettera h3{margin:28px 0 10px;font-size:21px}
+.lettera ul{padding-left:20px;margin:0 0 8px}
+.lettera li{margin-bottom:8px}
+.lettera .chiusa{font:700 22px/1.35 var(--titoli);color:var(--rosso);margin:26px 0}
+.testo-scheda{margin-top:12px}
+.testo-scheda h3{font-size:17px;margin:18px 0 6px}
+.testo-scheda ol{padding-left:22px;margin:0}
+.testo-scheda p,.testo-scheda li{font-size:16px;line-height:1.55;margin:0 0 8px}
+.testo-scheda .firma{margin-top:14px}
