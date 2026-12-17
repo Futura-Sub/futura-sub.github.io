@@ -420,3 +420,4 @@ dialog.scheda .chiudi{position:absolute;top:12px;right:12px;width:46px;height:46
 .testo-scheda ol{padding-left:22px;margin:0}
 .testo-scheda p,.testo-scheda li{font-size:16px;line-height:1.55;margin:0 0 8px}
 .testo-scheda .firma{margin-top:14px}
+.data-badge.mese b{font-size:18px;letter-spacing:.03em}
