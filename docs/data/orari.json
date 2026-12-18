@@ -1,14 +1,1 @@
-{
-  "luogo": "Piscina comunale di Ivrea",
-  "nota": "Gli orari possono cambiare durante le festività e nei mesi estivi: in caso di dubbio scrivi a Marco.",
-  "settimana": [
-    {
-      "giorno": "Venerdì",
-      "inizio": "20:00",
-      "fine": "21:00",
-      "attivita": "Aquagym",
-      "dettaglio": "Corsi di subacquea",
-      "tipo": "aquagym"
-    }
-  ]
-}
+{"luogo":"Dove: piscina di Ivrea","nota":"Gli orari possono cambiare durante le festività e nei mesi estivi: in caso di dubbio scrivi a Marco.","settimana":[{"giorno":"Venerdì","inizio":"20:00","fine":"21:00","attivita":"Corsi di subacquea","dettaglio":"Dove: piscina di Ivrea","tipo":"aquagym"}]}
