@@ -72,7 +72,7 @@ const waLink = (testo, chi) => {
 /* ---------- Header e footer comuni ---------- */
 const NAV = [
   ['index.html','Home','home'],['chi-siamo.html','Chi siamo','chi'],['eventi.html','Eventi e novità','eventi'],
-  ['corsi.html','Corsi','corsi'],['piscina.html','Piscina e Aquagym','piscina'],['gite.html','Gite e viaggi','gite'],
+  ['corsi.html','Corsi','corsi'],['piscina.html','Piscina','piscina'],['gite.html','Gite e viaggi','gite'],
   ['foto-video.html','Foto e video','foto'],['servizi-soci.html','Servizi soci','servizi'],['contatti.html','Contatti','contatti']
 ];
 const header = () => `
@@ -108,11 +108,11 @@ const footer = s => `
       <li>${ico('tel','style="width:16px;vertical-align:-3px"')} <a href="tel:+39${s.referente.telefono.replace(/\s/g,'')}">${esc(s.referente.telefono)}</a> (${esc(s.referente.nome)})</li>
       <li>${ico('wa','style="width:16px;vertical-align:-3px"')} <a href="${waLink('Ciao Marco, vorrei informazioni sul Futura Sub')}" target="_blank" rel="noopener">Scrivi su WhatsApp</a></li>
       ${s.referenteGite ? `<li>${ico('aereo','style="width:16px;vertical-align:-3px"')} Gite: <a href="${waLink('Ciao Susanna, vorrei informazioni sulle gite del Futura Sub', 'gite')}" target="_blank" rel="noopener">${esc(s.referenteGite.nome)} · ${esc(s.referenteGite.telefono)}</a></li>` : ''}
-      <li>${ico('pin','style="width:16px;vertical-align:-3px"')} ${s.sede ? esc(s.sede) : 'Ivrea (TO) · Aquagym alla ' + esc(s.piscina)}</li>
+      <li>${ico('pin','style="width:16px;vertical-align:-3px"')} ${s.sede ? esc(s.sede) : 'Ivrea (TO) · Corsi di subacquea · Dove: ' + esc(s.piscina)}</li>
     </ul></div>
     <div><h4>Collegamenti</h4><ul>
       <li><a href="eventi.html">Eventi e novità</a></li><li><a href="corsi.html">Corsi</a></li>
-      <li><a href="piscina.html">Piscina e Aquagym</a></li><li><a href="gite.html">Gite e viaggi</a></li>
+      <li><a href="piscina.html">Piscina</a></li><li><a href="gite.html">Gite e viaggi</a></li>
       <li><a href="foto-video.html">Foto e video</a></li></ul></div>
     <div><h4>Il circolo</h4><ul>
       <li><a href="chi-siamo.html">Chi siamo</a></li><li><a href="servizi-soci.html">Servizi soci</a></li>
